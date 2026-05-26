@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+        <color name="bg_primary">#0F172A</color>
+        <color name="bg_secondary">#111827</color>
+        <color name="board_bg">#1F2937</color>
+        <color name="grid_line">#334155</color>
+
+        <color name="block_cyan">#22D3EE</color>
+        <color name="block_purple">#A78BFA</color>
+        <color name="block_pink">#FB7185</color>
+        <color name="block_green">#34D399</color>
+        <color name="block_yellow">#FACC15</color>
+        <color name="block_orange">#FB923C</color>
+
+        <color name="button_primary">#6366F1</color>
+        <color name="button_selected">#4F46E5</color>
+
+        <color name="text_primary">#E5E7EB</color>
+        <color name="text_secondary">#94A3B8</color>
+
+</resources>
